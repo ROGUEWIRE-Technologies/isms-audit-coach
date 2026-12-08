@@ -1,5 +1,8 @@
 # isms-audit-coach
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Claude Skill](https://img.shields.io/badge/Claude-Skill-D97757.svg)](SKILL.md)
+
 An evidence-first Claude skill for information security audit and compliance work: risk registers, ISO 19011-style audits, audit findings, ISO/IEC 27001 ISMS design, NIS2 to ISO 27001 mapping, NIS2 and DORA applicability checks, and auditor interview practice.
 
 The idea at its core is something good auditors repeat often:

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: risk-register-dental-clinics
+expected_outcome: |
+  A risk register with 6 risks in a table, threat and vulnerability kept distinct, justified 1-5 scores with score = L x I, concrete treatments with role owners, residual risk, covering confidentiality, integrity and availability, plus assumptions and information to request.

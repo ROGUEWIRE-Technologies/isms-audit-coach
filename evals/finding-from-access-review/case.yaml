@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: finding-from-access-review
+expected_outcome: |
+  A single audit finding that cites the policy requirement (and a relevant ISO 27001 Annex A control by number), describes the evidence sampled, states the facts neutrally, classifies it as a nonconformity with a reasoned classification, treats the manager's statement as an unverified claim, and separates correction from corrective action with owner, due date and verification.
